@@ -1,0 +1,15 @@
+[package]
+name = "ssdfs-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI tools for the SSD-optimized FlashFS filesystem"
+
+[[bin]]
+name = "ssdfs"
+path = "src/main.rs"
+
+[dependencies]
+ssdfs = { workspace = true }
+anyhow = { workspace = true }
+clap = { workspace = true }
