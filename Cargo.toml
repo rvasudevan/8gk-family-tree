@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = ["crates/ssdfs", "crates/ssdfs-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["FlashFS contributors"]
+
+[workspace.dependencies]
+ssdfs = { path = "crates/ssdfs" }
+anyhow = "1"
+byteorder = "1"
+clap = { version = "4", features = ["derive"] }
+crc32fast = "1"
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
